@@ -16,20 +16,16 @@ The activities to complete before this class are:
 - After completing the previous parts, take the assessment test in the [course's Moodle](https://moodle2026-27.ua.es/moodle/course/view.php?id=1720). There are few questions, and it will take you a few minutes.
 
 
-!!! danger
-    The following materials are temporary and incomplete. If you choose to read them, you do so at your own risk.
-
-
-### Contents for the in-person session on Dec 5
+### Contents for the in-person session on Dec 2
 
 In the in-person class (5 hours 🕒️ long), we will see how to implement a logistic regressor in PyTorch by following the implementations of a binary logistic regressor <a href="https://colab.research.google.com/github/jaspock/me/blob/main/docs/materials/transformers/assets/notebooks/logistic.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> and a multinomial one <a href="https://colab.research.google.com/github/jaspock/me/blob/main/docs/materials/transformers/assets/notebooks/softmax.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> discussed in [this section](https://dlsi.ua.es/~japerez/materials/transformers/en/implementacion/#code-regressor). We will also explore an implementation of the skip-gram algorithm <a target="_blank" href="https://colab.research.google.com/github/jaspock/me/blob/main/docs/materials/transformers/assets/notebooks/skipgram.ipynb">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> discussed [here](https://dlsi.ua.es/~japerez/materials/transformers/en/implementacion/#code-skipgrams).
 
 The idea is for you to study and slightly modify the notebooks we are working on. In a later class, a more advanced assignment involving modifying the transformer's code will be presented.
 
-## Second session (December 12, 2025)
+## Second session (December 9, 2026)
 
-### Contents to prepare before the session on Dec 12 {#before-text2}
+### Contents to prepare before the session on Dec 9 {#before-text2}
 
 The activities to complete before this class are:
 
@@ -38,7 +34,10 @@ The activities to complete before this class are:
 - After completing the previous parts, take this [assessment test](https://forms.gle/7KDwRtXcrpxsKjHp7) on these contents. There are few questions, and it will take you a few minutes.
 - If you have time left, take the opportunity to review the contents of the first session.
 
-### Contents for the in-person session on Dec 12
+!!! danger
+    The following materials are temporary and incomplete. If you choose to read them, you do so at your own risk.
+
+### Contents for the in-person session on Dec 9
 
 In the in-person class (5 hours 🕒️ in duration), we will see how to implement in PyTorch a language model based on a feedforward neural network <a target="_blank" href="https://colab.research.google.com/github/jaspock/me/blob/main/docs/materials/transformers/assets/notebooks/ffnn.ipynb">
   <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>, and a transformer <a target="_blank" href="https://colab.research.google.com/github/jaspock/me/blob/main/docs/materials/transformers/assets/notebooks/transformer.ipynb">
@@ -49,9 +48,9 @@ A very similar notebook to the one of the feedforward neural network but focused
 
 The idea is for you to study and slightly modify the notebooks we are working on. We will also present the [assignment](assignment-interpretability.md) on mechanistic interpretability you need to submit for this module of the course.
 
-## Third session (December 19, 2025)
+## Third session (December 16, 2026)
 
-### Contents to prepare before the session on Jan 19 {#before-text3}
+### Contents to prepare before the session on Dec 16 {#before-text3}
 
 The activities to complete before this class are:
 
@@ -61,12 +60,12 @@ The activities to complete before this class are:
 - After completing the previous parts, take this [assessment test](https://forms.gle/GRK5SLc3STkup8at9) on these contents. There are few questions, and it will take you a few minutes.
 - If you have time left, take the opportunity to review all the contents from previous sessions.
 
-### Contents for the in-person session on Dec 19
+### Contents for the in-person session on Dec 16
 
 In the in-person class (5 hours 🕒️ in duration), we will see how to implement on top of our transformer architecture code both a language model based on a decoder <a target="_blank" href="https://colab.research.google.com/github/jaspock/me/blob/main/docs/materials/transformers/assets/notebooks/lmgpt.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> and a named entity recognition model <a target="_blank" href="https://colab.research.google.com/github/jaspock/me/blob/main/docs/materials/transformers/assets/notebooks/nerbert.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> based on an encoder.
 
 We will take the opportunity to review some aspects of the code from previous sessions and relate theoretical aspects with practical ones.
 
-## Fourth session (January 14, 2026)
+## Fourth session (December 23, 2026)
 
 This fourth session is actually the first and only session on the topic of speech. See the page on [speech](speech.md) to view the contents prior to this session.
