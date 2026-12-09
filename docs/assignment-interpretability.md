@@ -1,8 +1,5 @@
 # Assignment on Mechanistic Interpretability of Transformers
 
-!!! danger
-    These materials are temporary and incomplete. If you choose to read them, you do so at your own risk.
-
 **Mechanistic interpretability** in the context of artificial intelligence seeks to provide a motivated explanation of how machine learning models function. It is a crucial approach to building trust in systems and inducing certain behaviors in them. Within the field of mechanistic interpretability, there are many techniques that can be applied to transformers. Here, we will focus on [activation patching][patching].
 
 [patching]: https://dynalist.io/d/n2ZWtnoYHrU1s4vnFSAQ519J#z=qeWBvs-R-taFfcCq-S_hgMqx
@@ -50,7 +47,15 @@ Some additional corrupted texts that may be interesting to explore are, for exam
 
 ## Submission
 
-In this assignment, your task is to write the code to generate graphs and probabilities like those above, propose your own clean and corrupted texts (try to be creative and avoid studying very similar texts or phenomena), perform a similar analysis, and write a report in a document of 1000–1500 words (both limits are strict). In this document, you should present and explain the implemented code, along with your approach, results, and relevant conclusions. Original ideas and additional experiments are welcome. The document in PDF format must be submitted via the UACloud *evaluation tools* **before 23:55 on Sunday, January 26, 2026** (Alicante time). The assignment must be done in pairs. Remember to include both authors' names in the document.
+In this assignment, your task is to write the code to generate graphs and probabilities like those above, propose your own clean and corrupted texts (try to be creative and avoid studying very similar texts or phenomena), perform a similar analysis, and write a report. In this document, you should present and explain the implemented code, along with your approach, results, and relevant conclusions. Original ideas and additional experiments are welcome. 
+
+The report must follow the [format](https://acl-org.github.io/ACLPUB/formatting.html) of ACL (Association for Computational Linguistics) papers. Although there is a [DOCX](https://2023.aclweb.org/downloads/acl2023.docx) version, using the [LaTeX](https://github.com/acl-org/acl-style-files) template is recommended.
+
+- Maximum length: 3 pages, excluding references.
+- Submit the report as a PDF file.
+- Write it in English.
+
+The resulting PDF file must be submitted via the corresponding activity in the course's Moodle **before 23:59 on January 10, 2027** (Alicante time). The assignment must be completed in groups of 2 to 3 people. Only one group member needs to submit it. Remember to include both authors' names in the document.
 
 ## Base Code 
 
@@ -132,7 +137,7 @@ Finally, note that this discussion simplifies the task described earlier in the 
 
 ## Further Knowledge
 
-The above is just one of many analyses proposed within mechanistic interpretability. For this assignment, you are not expected to go beyond this. However, if you are interested in learning about a couple more analyses, you can check out [this tutorial][lines50]. Note that although the tutorial uses a library for activation patching, in this assignment, you are not allowed to use any library for this and must implement it directly in the minGPT code. A much more detailed review of mechanistic interpretability can be found in [this work][nanda] by Neel Nanda.
+The above is just one of many analyses proposed within mechanistic interpretability. For this assignment, you are not expected to go beyond this. However, if you are interested in learning about a couple more analyses, you can check out [this tutorial][lines50] or this [survey](https://arxiv.org/abs/2405.00208v1). Note that although the tutorial uses a library for activation patching, in this assignment, you are not allowed to use any library for this and must implement it directly in the minGPT code. A much more detailed review of mechanistic interpretability can be found in [this work][nanda] by Neel Nanda.
 
 [lines50]: https://www.lesswrong.com/posts/hnzHrdqn3nrjveayv/how-to-transformer-mechanistic-interpretability-in-50-lines
 [nanda]: https://www.neelnanda.io/mechanistic-interpretability/glossary
