@@ -1,8 +1,5 @@
 # Architectures for Speech
 
-!!! danger
-    These materials are temporary and incomplete. If you choose to read them, you do so at your own risk.
-    
 In this module, we briefly study some neural models used to process speech. The professor for this module is Juan Antonio Pérez Ortiz.
 
 Class materials complement the reading of some chapters from a textbook ("Speech and Language Processing" by Dan Jurafsky and James H. Martin, third edition draft, available online) with annotations made by the professor.
@@ -15,6 +12,9 @@ The activities to complete before this class are:
 
 - Reading and studying the contents of [this page](https://www.dlsi.ua.es/~japerez/materials/transformers/en/speech/) on speech recognition. As you will see, the page indicates which contents you should read from the book. After a first reading, read the professor's annotations to help you understand the key concepts of the chapter. Then, perform a second reading of the chapter from the book. After finishing this part, read the description of [modern architectures](https://www.dlsi.ua.es/~japerez/materials/transformers/en/speech/#arquitecturas-modernas-para-el-procesamiento-de-voz) specific to speech recognition. In total, this part should take you about 4 hours 🕒️ of work.
 - After completing the previous parts, take the assessment test in the [course's Moodle](https://moodle2026-27.ua.es/moodle/course/view.php?id=1720). There are few questions (fewer than in previous tests, in fact), and it will only take a few minutes.
+
+!!! danger
+    These materials are temporary and incomplete. If you choose to read them, you do so at your own risk.
 
 ### Contents for the in-person session on Dec 23
 
