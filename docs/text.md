@@ -57,9 +57,6 @@ The activities to complete before this class are:
 - After completing the previous parts, take the assessment test in the [course's Moodle](https://moodle2026-27.ua.es/moodle/course/view.php?id=1720). There are few questions, and it will take you a few minutes.
 - If you have time left, take the opportunity to review all the contents from previous sessions.
 
-!!! danger
-    The following materials are temporary and incomplete. If you choose to read them, you do so at your own risk.
-
 ### Contents for the in-person session on Dec 16
 
 In the in-person class (5 hours 🕒️ in duration), we will see how to implement on top of our transformer architecture code both a language model based on a decoder <a target="_blank" href="https://colab.research.google.com/github/jaspock/me/blob/main/docs/materials/transformers/assets/notebooks/lmgpt.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> and a named entity recognition model <a target="_blank" href="https://colab.research.google.com/github/jaspock/me/blob/main/docs/materials/transformers/assets/notebooks/nerbert.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> based on an encoder.
